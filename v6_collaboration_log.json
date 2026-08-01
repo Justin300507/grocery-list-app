@@ -1,0 +1,48 @@
+{
+  "decisions": [
+    {
+      "agent": "product_manager",
+      "decision": "product_spec_created",
+      "rationale": "Easily create and share grocery lists with categories and quantities.",
+      "data": {
+        "features": 7,
+        "user_stories": 8,
+        "must_have": [
+          "Create Grocery List",
+          "Add Items with Quantities",
+          "Edit and Delete Items",
+          "View All Grocery Lists"
+        ]
+      }
+    },
+    {
+      "agent": "architect",
+      "decision": "architecture_created",
+      "rationale": "19 endpoints across 5 files",
+      "data": {
+        "endpoints": 19
+      }
+    },
+    {
+      "agent": "tech_lead",
+      "decision": "constraints_set",
+      "rationale": "The proposed architecture for the Grocery List App is generally well-structured, adhering to FastAPI conventions and the project specifications. Howev",
+      "data": {
+        "critical_issues": 2,
+        "auth_endpoints": 9,
+        "pagination_required": 2
+      }
+    },
+    {
+      "agent": "orchestrator",
+      "decision": "pipeline_complete",
+      "rationale": "V6 score: 61/100",
+      "data": {
+        "total_time": 174.88,
+        "can_export": false
+      }
+    }
+  ],
+  "conflicts": [],
+  "shared_context_keys": []
+}
